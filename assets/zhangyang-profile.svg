@@ -1,28 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
-<title id="title">Zhang Yang ASCII terminal profile</title><desc id="desc">AI Agent Product Manager and social science researcher portfolio</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15251b"/><stop offset="0.45" stop-color="#070b09"/><stop offset="1" stop-color="#020303"/></linearGradient></defs><rect width="1200" height="980" rx="18" fill="url(#bg)"/>
-<rect x="18" y="18" width="1164" height="944" rx="12" fill="#08110c" stroke="#1d3827" stroke-width="2"/>
-<rect x="18" y="18" width="1164" height="46" rx="12" fill="#0d1a12"/>
-<circle cx="46" cy="41" r="7" fill="#f26d68"/><circle cx="70" cy="41" r="7" fill="#ffb04f"/><circle cx="94" cy="41" r="7" fill="#69f59a"/>
-<text x="124" y="47" fill="#d0d68a" font-family="Menlo,monospace" font-size="18" font-weight="700">zhangyang@portfolio:~$</text>
-<line x1="36" y1="82" x2="1164" y2="82" stroke="#1d3827"/>
-<text x="58" y="128" fill="#69f59a" font-family="Menlo,monospace" font-size="16">$ whoami</text>
-<text x="58" y="180" fill="#fff2c3" font-family="Menlo,monospace" font-size="42" font-weight="700">Zhang Yang</text>
-<text x="58" y="218" fill="#ffb04f" font-family="Menlo,monospace" font-size="18">AI Agent Product Manager · Social Science Researcher</text>
-<text x="58" y="252" fill="#f56f7d" font-family="Menlo,monospace" font-size="17">Open to AI Agent &amp; PM internships</text>
-<text x="58" y="304" fill="#f26d68" font-family="Menlo,monospace" font-size="18" font-weight="700">profile.log</text>
-<text x="58" y="334" fill="#d5e2b2" font-family="Menlo,monospace" font-size="15">I turn complex research and service workflows into</text>
-<text x="58" y="358" fill="#d5e2b2" font-family="Menlo,monospace" font-size="15">useful, testable agent products.</text>
-<text x="58" y="410" fill="#f26d68" font-family="Menlo,monospace" font-size="18" font-weight="700">experience.log</text>
-<text x="58" y="442" fill="#fff2c3" font-family="Menlo,monospace" font-size="16" font-weight="700">AI Agent Product Intern · CAICT</text>
-<text x="58" y="463" fill="#a9b47b" font-family="Menlo,monospace" font-size="12">Jun–Oct 2026</text>
-<text x="58" y="484" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14" font-weight="400">• 22 country-expert agents · LLM benchmark testing</text>
-<text x="58" y="511" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14" font-weight="400">• Visitor management · NLP search · report generation</text>
-<text x="58" y="538" fill="#fff2c3" font-family="Menlo,monospace" font-size="16" font-weight="700">Product / Legal Services · Xuhui Justice Bureau</text>
-<text x="58" y="559" fill="#a9b47b" font-family="Menlo,monospace" font-size="12">Sep 2025–Apr 2026</text>
-<text x="58" y="580" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14" font-weight="400">• AI forms · lawyer matching · workflow optimization</text>
-<rect x="720" y="104" width="410" height="410" rx="8" fill="#0c1710" stroke="#284533"/>
-<g transform="translate(730 114) scale(.39)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1250" role="img" aria-label="Zhang Yang terminal portfolio">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18241d"/><stop offset=".45" stop-color="#080b0a"/><stop offset="1" stop-color="#020303"/></linearGradient></defs>
+<rect width="1200" height="1250" fill="url(#bg)"/>
+<rect x="28" y="28" width="1144" height="1194" rx="12" fill="#050807" stroke="#284533" stroke-width="2"/>
+<rect x="28" y="28" width="1144" height="48" rx="12" fill="#0d1a12"/>
+<circle cx="56" cy="52" r="7" fill="#f26d68"/><circle cx="80" cy="52" r="7" fill="#ffb04f"/><circle cx="104" cy="52" r="7" fill="#69f59a"/>
+<text x="134" y="58" fill="#d0d68a" font-family="Menlo,Monaco,monospace" font-size="17" font-weight="700">zhangyang@portfolio:~$</text>
+<line x1="48" y1="94" x2="1152" y2="94" stroke="#1d3827"/>
+<rect x="48" y="116" width="500" height="495" rx="8" fill="#08110c" stroke="#284533"/>
+<rect x="568" y="116" width="584" height="495" rx="8" fill="#08110c" stroke="#284533"/>
+<text x="70" y="154" fill="#69f59a" font-family="Menlo,Monaco,monospace" font-size="15" font-weight="700">$ whoami</text>
+<text x="70" y="207" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="42" font-weight="700">Zhang Yang</text>
+<text x="70" y="242" fill="#ffb04f" font-family="Menlo,Monaco,monospace" font-size="17" font-weight="700">AI Agent Product Manager</text>
+<text x="70" y="268" fill="#ffb04f" font-family="Menlo,Monaco,monospace" font-size="17" font-weight="400">Social Science Researcher</text>
+<text x="70" y="302" fill="#f56f7d" font-family="Menlo,Monaco,monospace" font-size="15" font-weight="700">Open to AI Agent &amp; PM internships</text>
+<g transform="translate(72 330) scale(.22)">
 <text x="16" y="28" fill="rgb(129,135,79)">x</text>
 <text x="27" y="28" fill="rgb(127,133,78)">n</text>
 <text x="38" y="28" fill="rgb(127,133,78)">n</text>
@@ -5832,15 +5823,41 @@
 <text x="962" y="1003" fill="rgb(127,133,78)">n</text>
 <text x="973" y="1003" fill="rgb(127,133,78)">n</text>
 </g>
-<text x="730" y="548" fill="#f56f7d" font-family="Menlo,monospace" font-size="15" font-weight="700">热闹的世界，有时沉默</text>
-<line x1="58" y1="620" x2="1142" y2="620" stroke="#1d3827"/>
-<text x="58" y="662" fill="#f26d68" font-family="Menlo,monospace" font-size="18" font-weight="700">projects.log</text>
-<text x="58" y="700" fill="#fff2c3" font-family="Menlo,monospace" font-size="16" font-weight="700">Evidence-based Survey &amp; Decision Agent</text>
-<text x="78" y="725" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14">Architect · Pydantic AI · 8 tools · 100 synthetic respondents</text>
-<text x="58" y="766" fill="#fff2c3" font-family="Menlo,monospace" font-size="16" font-weight="700">Nuwa / The Spinoza Project</text>
-<text x="78" y="791" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14">Core member · dynamic personality vectors · false positives ~7%</text>
-<text x="58" y="832" fill="#fff2c3" font-family="Menlo,monospace" font-size="16" font-weight="700">Food Label Early Warning System</text>
-<text x="78" y="857" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14">Product lead · OCR + RAG + LLM · Shanghai Bronze Award</text>
-<text x="58" y="910" fill="#f26d68" font-family="Menlo,monospace" font-size="18" font-weight="700">toolkit.log</text>
-<text x="58" y="938" fill="#d0d68a" font-family="Menlo,monospace" font-size="14">Pydantic AI · RAG · Prompt Engineering · Python · R · Stata · Git</text>
+<text x="72" y="575" fill="#f56f7d" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="700">热闹的世界，有时沉默</text>
+<text x="592" y="154" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="17" font-weight="700">Dossiers.log</text>
+<rect x="592" y="198" width="536" height="110" rx="5" fill="#0c1710" stroke="#1d3827"/>
+<text x="612" y="228" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="15" font-weight="700">Evidence-based Survey Agent</text>
+<text x="612" y="253" fill="#ffb04f" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="700">Architect · 2026–present</text>
+<text x="612" y="280" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Pydantic AI · blind review · 8 tools · 100 synthetic respondents</text>
+<rect x="592" y="330" width="536" height="110" rx="5" fill="#0c1710" stroke="#1d3827"/>
+<text x="612" y="360" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="15" font-weight="700">Nuwa / The Spinoza Project</text>
+<text x="612" y="385" fill="#ffb04f" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="700">Core member · 2026–present</text>
+<text x="612" y="412" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Dynamic personality vectors · false positives reduced to ~7%</text>
+<rect x="592" y="462" width="536" height="110" rx="5" fill="#0c1710" stroke="#1d3827"/>
+<text x="612" y="492" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="15" font-weight="700">Food Label Early Warning</text>
+<text x="612" y="517" fill="#ffb04f" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="700">Product lead · 2025</text>
+<text x="612" y="544" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">OCR + RAG + LLM · Shanghai Bronze Award</text>
+<rect x="48" y="635" width="546" height="415" rx="8" fill="#08110c" stroke="#284533"/>
+<rect x="618" y="635" width="534" height="415" rx="8" fill="#08110c" stroke="#284533"/>
+<text x="70" y="675" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="17" font-weight="700">Experience.log</text>
+<text x="70" y="718" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="700">AI Agent Product Intern · CAICT</text>
+<text x="70" y="742" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Jun–Oct 2026 · BRICS AI Center</text>
+<text x="70" y="780" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• 22 country-expert agents</text>
+<text x="70" y="806" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• LLM benchmark testing</text>
+<text x="70" y="832" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• Visitor-management system delivery</text>
+<text x="70" y="878" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="700">Product / Legal Services · Xuhui Justice Bureau</text>
+<text x="70" y="902" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Sep 2025–Apr 2026</text>
+<text x="70" y="940" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• AI forms and lawyer matching</text>
+<text x="70" y="966" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• Structured intake and routing workflows</text>
+<text x="640" y="675" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="17" font-weight="700">Projects.log</text>
+<text x="640" y="718" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="700">Evidence-based Survey & Decision Agent</text>
+<text x="640" y="744" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Reviewer agent · approval tiers · model routing</text>
+<text x="640" y="800" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="700">Nuwa / The Spinoza Project</text>
+<text x="640" y="826" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Social simulation · dynamic personality modeling</text>
+<text x="640" y="882" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="700">Food Label Early Warning System</text>
+<text x="640" y="908" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Product loop: OCR → risk → education → Q&amp;A</text>
+<rect x="48" y="1075" width="1104" height="105" rx="8" fill="#08110c" stroke="#284533"/>
+<text x="70" y="1115" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="17" font-weight="700">Toolkit.log</text>
+<text x="70" y="1150" fill="#d0d68a" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">Pydantic AI · Agent workflows · RAG · Prompt Engineering · LLM-as-Judge · Python · R · Stata · Git</text>
+<text x="70" y="1184" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">zhangyang2023@sjtu.edu.cn  ·  Shanghai, China</text>
 </svg>
