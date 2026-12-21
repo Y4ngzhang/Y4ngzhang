@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
 <title id="title">Zhang Yang ASCII terminal profile</title><desc id="desc">AI Agent Product Manager and social science researcher portfolio</desc>
-<rect width="1200" height="980" rx="18" fill="#0b1712"/>
-<rect x="18" y="18" width="1164" height="944" rx="12" fill="#12231a" stroke="#7b9860" stroke-width="2"/>
-<rect x="18" y="18" width="1164" height="46" rx="12" fill="#1b3022"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15251b"/><stop offset="0.45" stop-color="#070b09"/><stop offset="1" stop-color="#020303"/></linearGradient></defs><rect width="1200" height="980" rx="18" fill="url(#bg)"/>
+<rect x="18" y="18" width="1164" height="944" rx="12" fill="#08110c" stroke="#1d3827" stroke-width="2"/>
+<rect x="18" y="18" width="1164" height="46" rx="12" fill="#0d1a12"/>
 <circle cx="46" cy="41" r="7" fill="#f26d68"/><circle cx="70" cy="41" r="7" fill="#ffb04f"/><circle cx="94" cy="41" r="7" fill="#69f59a"/>
 <text x="124" y="47" fill="#d0d68a" font-family="Menlo,monospace" font-size="18" font-weight="700">zhangyang@portfolio:~$</text>
-<line x1="36" y1="82" x2="1164" y2="82" stroke="#284533"/>
+<line x1="36" y1="82" x2="1164" y2="82" stroke="#1d3827"/>
 <text x="58" y="128" fill="#69f59a" font-family="Menlo,monospace" font-size="16">$ whoami</text>
 <text x="58" y="180" fill="#fff2c3" font-family="Menlo,monospace" font-size="42" font-weight="700">Zhang Yang</text>
 <text x="58" y="218" fill="#ffb04f" font-family="Menlo,monospace" font-size="18">AI Agent Product Manager · Social Science Researcher</text>
@@ -21,7 +21,7 @@
 <text x="58" y="538" fill="#fff2c3" font-family="Menlo,monospace" font-size="16" font-weight="700">Product / Legal Services · Xuhui Justice Bureau</text>
 <text x="58" y="559" fill="#a9b47b" font-family="Menlo,monospace" font-size="12">Sep 2025–Apr 2026</text>
 <text x="58" y="580" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14" font-weight="400">• AI forms · lawyer matching · workflow optimization</text>
-<rect x="720" y="104" width="410" height="410" rx="8" fill="#b2bd70" stroke="#7b9860"/>
+<rect x="720" y="104" width="410" height="410" rx="8" fill="#0c1710" stroke="#284533"/>
 <g transform="translate(730 114) scale(.39)">
 <text x="16" y="28" fill="rgb(129,135,79)">x</text>
 <text x="27" y="28" fill="rgb(127,133,78)">n</text>
@@ -5833,7 +5833,7 @@
 <text x="973" y="1003" fill="rgb(127,133,78)">n</text>
 </g>
 <text x="730" y="548" fill="#f56f7d" font-family="Menlo,monospace" font-size="15" font-weight="700">热闹的世界，有时沉默</text>
-<line x1="58" y1="620" x2="1142" y2="620" stroke="#284533"/>
+<line x1="58" y1="620" x2="1142" y2="620" stroke="#1d3827"/>
 <text x="58" y="662" fill="#f26d68" font-family="Menlo,monospace" font-size="18" font-weight="700">projects.log</text>
 <text x="58" y="700" fill="#fff2c3" font-family="Menlo,monospace" font-size="16" font-weight="700">Evidence-based Survey &amp; Decision Agent</text>
 <text x="78" y="725" fill="#b6d2ba" font-family="Menlo,monospace" font-size="14">Architect · Pydantic AI · 8 tools · 100 synthetic respondents</text>
