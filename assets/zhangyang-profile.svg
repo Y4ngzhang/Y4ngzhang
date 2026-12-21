@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1800" role="img" aria-label="Zhang Yang complete terminal portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1980" role="img" aria-label="Zhang Yang complete terminal portfolio">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18241d"/><stop offset=".45" stop-color="#080b0a"/><stop offset="1" stop-color="#020303"/></linearGradient></defs>
-<rect width="1400" height="1800" fill="url(#bg)"/>
-<rect x="26" y="26" width="1348" height="1748" rx="14" fill="#050807" stroke="#284533" stroke-width="2"/>
+<rect width="1400" height="1980" fill="url(#bg)"/>
+<rect x="26" y="26" width="1348" height="1928" rx="14" fill="#050807" stroke="#284533" stroke-width="2"/>
 <rect x="26" y="26" width="1348" height="52" rx="14" fill="#0d1a12"/>
 <circle cx="56" cy="52" r="7" fill="#f26d68"/><circle cx="80" cy="52" r="7" fill="#ffb04f"/><circle cx="104" cy="52" r="7" fill="#69f59a"/>
 <text x="138" y="60" fill="#d0d68a" font-family="Menlo,Monaco,monospace" font-size="18" font-weight="700">zhangyang@portfolio:~$</text>
@@ -16,11 +16,12 @@
 <text x="210" y="362" fill="#d5f7d8" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="400">Shanghai, China</text>
 <text x="74" y="392" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="11" font-weight="700">EDUCATION</text>
 <text x="210" y="392" fill="#d5f7d8" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="400">Shanghai Jiao Tong University</text>
+<text x="210" y="414" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Public Administration · 2023.09–present</text>
 <text x="74" y="422" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="11" font-weight="700">EMAIL</text>
 <text x="210" y="422" fill="#d5f7d8" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="400">zhangyang2023@sjtu.edu.cn</text>
 <text x="74" y="452" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="11" font-weight="700">FOCUS</text>
 <text x="210" y="452" fill="#d5f7d8" font-family="Menlo,Monaco,monospace" font-size="14" font-weight="400">AI agents · product design · social research</text>
-<rect x="74" y="482" width="220" height="145" rx="4" fill="#b2bd70" stroke="#174b38" stroke-width="2"/>
+<rect x="74" y="482" width="220" height="220" rx="4" fill="#b2bd70" stroke="#174b38" stroke-width="2"/>
 <g transform="translate(74 482) scale(.22)">
 <text x="16" y="28" fill="rgb(129,135,79)">x</text>
 <text x="27" y="28" fill="rgb(127,133,78)">n</text>
@@ -5862,7 +5863,7 @@
 <text x="90" y="1100" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• Designed AI form generation and professional lawyer matching for online legal services.</text>
 <text x="74" y="1132" fill="#ffcb6b" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="700">Workflow optimization</text>
 <text x="90" y="1158" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• Turned legal needs into structured intake, routing, and follow-up workflows.</text>
-<rect x="48" y="1198" width="1304" height="430" rx="8" fill="#08110c" stroke="#284533"/>
+<rect x="48" y="1198" width="1304" height="570" rx="8" fill="#08110c" stroke="#284533"/>
 <text x="74" y="1240" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="18" font-weight="700">Projects.log</text>
 <text x="74" y="1286" fill="#fff2c3" font-family="Menlo,Monaco,monospace" font-size="15" font-weight="700">Evidence-based Survey &amp; Decision Agent</text>
 <text x="74" y="1310" fill="#ffb04f" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="700">Architect · 2026–present</text>
@@ -5876,7 +5877,10 @@
 <text x="74" y="1538" fill="#ffb04f" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="700">Product lead · 2025 · Shanghai Bronze Award</text>
 <text x="90" y="1568" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Product design — Designed the photo recognition → risk analysis → personalized education → Q&amp;A loop.</text>
 <text x="90" y="1592" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Technical delivery — Integrated OCR, RAG, and LLMs for label recognition, risk interpretation, and personalized advice.</text>
-<text x="74" y="1680" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="18" font-weight="700">Toolkit.log</text>
-<text x="220" y="1680" fill="#d0d68a" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Pydantic AI · Agent workflows · RAG · Prompt Engineering · LLM-as-Judge · Python · R · Stata · Git</text>
-<text x="74" y="1718" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">zhangyang2023@sjtu.edu.cn  ·  Shanghai, China</text>
+<text x="74" y="1640" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="18" font-weight="700">Competitions &amp; Research</text>
+<text x="74" y="1674" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• National Urban Governance Case Challenge · First Prize · 2024</text>
+<text x="74" y="1702" fill="#b6d2ba" font-family="Menlo,Monaco,monospace" font-size="13" font-weight="400">• Tang WenZhi Cup Social Sciences Competition · Second Prize · 2024–25</text>
+<text x="74" y="1748" fill="#f26d68" font-family="Menlo,Monaco,monospace" font-size="18" font-weight="700">Toolkit.log</text>
+<text x="220" y="1748" fill="#d0d68a" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">Pydantic AI · Agent workflows · RAG · Prompt Engineering · LLM-as-Judge · Python · R · Stata · Git</text>
+<text x="74" y="1786" fill="#a9b47b" font-family="Menlo,Monaco,monospace" font-size="12" font-weight="400">zhangyang2023@sjtu.edu.cn  ·  Shanghai, China</text>
 </svg>
