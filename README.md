@@ -1,7 +1,9 @@
 <div align="center">
 
-<img src="./assets/profile-screenshot.png" alt="Zhang Yang terminal-style portfolio" width="100%" />
+<h2>⌁ <a href="https://y4ngzhang.github.io/Y4ngzhang/">OPEN MY INTERACTIVE PORTFOLIO ↗</a> ⌁</h2>
 
-<p><a href="https://y4ngzhang.github.io/Y4ngzhang/">Open the interactive GitHub Pages portfolio →</a></p>
+<p><code>https://y4ngzhang.github.io/Y4ngzhang/</code></p>
+
+<img src="./assets/profile-screenshot.png" alt="Zhang Yang terminal-style portfolio" width="100%" />
 
 </div>
